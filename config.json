@@ -5,7 +5,7 @@
     "subtitle": "备用数据源，防屏不迷路",
     "qqText": "猛戳这里加入QQ群: ",
     "qqHighlight": "点击",
-    "qqUrl": "./社群推荐",
+    "qqUrl": "./qq.html",
     "email": "bin.mail@qq.com",
     "footer": "本站接口资源由【误道者】整理。所有资源均来自互联网，版权归原作者所有。仅供测试学习使用，请勿用于违法及商业用途，请勿付费购买。如涉及侵权，请联系删除。",
     "enableGuide": false
@@ -21,7 +21,7 @@
       { "name": "简约风<格>", "role": "推广贡献", "desc": "将本网页内嵌 APP 进行推广分发", "avatar": "vip/简约风格.jpg" }
     ],
     "quickLinks": [
-      { "icon": "vip/qq.svg", "label": "加入Q群", "url": "./qq" },
+      { "icon": "vip/qq.svg", "label": "加入Q群", "url": "./qq.html" },
       { "icon": "vip/wc.svg", "label": "微信赞赏", "type": "modal", "title": "微信赞赏码", "image": "vip/zsm.jpg", "tip": "感谢认可，你的每一次赞赏，都是我坚持的底气，万分感谢陪伴" },
       { "icon": "vip/tg.svg", "label": "TG群组", "url": "https://t.me/tg6603" },
       { "icon": "vip/gh.svg", "label": "GitHub", "url": "https://github.com/lubin776/tvbox-api-backup" }
